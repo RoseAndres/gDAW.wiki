@@ -1,3 +1,4 @@
 Welcome to the GoDAW wiki!
 
-## [WaveformPlayer](https://github.com/RoseAndres/GoDAW/wiki/WaveformPlayer)
+### **Custom Nodes**
+- [WaveformPlayer](https://github.com/RoseAndres/GoDAW/wiki/WaveformPlayer)
