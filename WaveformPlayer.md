@@ -63,13 +63,25 @@ enum **Waveform:** <a name="waveform" />
 \
 ## **Property Descriptions**
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack**\
-Default: `0.5`
+Default: `0.5`\
+\
+The length of time in seconds that the Attack phase will last.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack_shape**\
-Default: `0.5`
+Default: `0.5`\
+\
+A value between 0.0 and 1.0 that determines the shape of the Attack curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay**\
-Default: `0.5`
+Default: `0.5`\
+\
+The length of time in seconds that the Decay phase will last.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay_shape**\
-Default: `0.5`
+Default: `0.5`\
+\
+A value between 0.0 and 1.0 that determines the shape of the Decay curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **hz**\
 Default: `220`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **limit**\
@@ -83,9 +95,15 @@ Default: `4`
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **play**\
 Default: `false`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release**\
-Default: `0,5`
+Default: `0.5`\
+\
+The length of time in seconds that the Release phase will last.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release_shape**\
-Default: `0.5`
+Default: `0.5`\
+\
+A value between 0.0 and 1.0 that determines the shape of the Release curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **sustain**\
 Default: `0.5`
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **use_hz**\
