@@ -40,3 +40,10 @@ Emitted when this WaveformPlayer's ADSR state is changed.\
 `from` the key of the State this WaveformPlayer transitioned from.\
 `to` the key of the State this WaveformPlayer transitioned to.\
 `time_in_state` the amount of time in ms this WaveformPlayer was in the *from* state.\
+
+## **Enumerations**
+enum **Note**:\
+- **C - B** = **0 - 12** --- The musical note this WaveformPlayer will play. 
+- **CS, EB, FS, GS, BB** = **1, 3, 6, 8, 10** --- `-S` and `-B` indicate sharp and flat, respectively. Thus, `CS` and `BB` are equivalent to C<sup>*#*</sup> and B<sup>*b*</sup>.\ 
+
+Note: These values of this enum are hard-coded; it does not account for equivalent notes (A<sup>*#*</sup> and B<sup>*b*</sup>, for example).
