@@ -46,4 +46,10 @@ enum **Note:**
 - **C, D, E, F, G, A, B** = **0, 2, 4, 5, 7, 9, 11** --- The musical note this WaveformPlayer will play. 
 - **CS, EB, FS, GS, BB** = **1, 3, 6, 8, 10** --- `-S` and `-B` indicate sharp and flat, respectively. Thus, `CS` and `BB` are equivalent to C<sup>*#*</sup> and B<sup>*b*</sup>.\
 \
-Note: The values of this enum are hard-coded; it does not account for equivalent notes (A<sup>*#*</sup> and B<sup>*b*</sup> or C<sup>*b*</sup> and B, for example).
+Note: The values of this enum are hard-coded; it does not account for equivalent notes (A<sup>*#*</sup> and B<sup>*b*</sup> or C<sup>*b*</sup> and B, for example).\
+---
+enum **Waveform:**
+- **SINE** = **0** --- This WaveformPlayer will use a Sine wave to generate sound. 
+- **TRIANGLE** = **1** --- This WaveformPlayer will use a Triangle wave to generate sound.
+- **SQUARE** = **2** --- This WaveformPlayer will use a Square wave to generate sound.
+- **SAW** = **3** --- This WaveformPlayer will use a Saw wave to generate sound.
