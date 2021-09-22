@@ -62,63 +62,33 @@ enum **Waveform:** <a name="waveform" />
 - **SAW** = **3** --- A Saw wave will be used to generate sound. 
 \
 ## **Property Descriptions**
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack** \
-| Default |
-|---------|
-| `0.5` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack**\
+Default: `0.5`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack_shape**\
-| Default |
-|---------|
-| `0.5` |
+Default: `0.5`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay**\
-| Default |
-|---------|
-| `0.5` |
+Default: `0.5`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay_shape**\
-| Default |
-|---------|
-| `0.5` |
+Default: `0.5`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **hz**\
-| Default |
-|---------|
-| `220` |
+Default: `220`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **limit**\
-| Default |
-|---------|
-| `0.6` |
+Default: `0.6`
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **linear**\
-| Default |
-|---------|
-| `false` |
+Default: `false`
 - [Note](#note) **note**\
-| Default |
-|---------|
-| `C` |
+Default: `C`
 - [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **octave**\
-| Default |
-|---------|
-| `4` |
+Default: `4`
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **play**\
-| Default |
-|---------|
-| `false` |
+Default: `false`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release**\
-| Default |
-|---------|
-| `0.5` |
+Default: `0,5`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release_shape**\
-| Default |
-|---------|
-| `0.5` |
+Default: `0.5`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **sustain**\
-| Default |
-|---------|
-| `0.5` |
+Default: `0.5`
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **use_hz**\
-| Default |
-|---------|
-| `false` |
+Default: `false`
 - [Waveform](#waveform) **waveform**\
-| Default |
-|---------|
-| `SINE` |
+Default: `SINE`
