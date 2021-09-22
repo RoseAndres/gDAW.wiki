@@ -65,25 +65,28 @@ enum **Waveform:** <a name="waveform" />
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack**\
 Default: `0.5`\
 \
-The length of time in seconds that the Attack phase will last.
+The length of time (in seconds) that the Attack phase will last.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack_shape**\
 Default: `0.5`\
 \
-A value between 0.0 and 1.0 that determines the shape of the Attack curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential.
+A value between 0.0 and 1.0 that determines the shape of the Attack curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential. This value will be ignored if `linear` is set to `true`.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay**\
 Default: `0.5`\
 \
-The length of time in seconds that the Decay phase will last.
+The length of time (in seconds) that the Decay phase will last.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay_shape**\
 Default: `0.5`\
 \
-A value between 0.0 and 1.0 that determines the shape of the Decay curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential.
+A value between 0.0 and 1.0 that determines the shape of the Decay curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential. This value will be ignored if `linear` is set to `true`.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **hz**\
-Default: `220`
+Default: `220`\
+\
+A raw Hz value. This will be used as the sound's frequency instead of finding it with `note` and `octave`, if `use_hz` is set to `true`.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **limit**\
 Default: `0.6`
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **linear**\
@@ -97,12 +100,12 @@ Default: `false`
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release**\
 Default: `0.5`\
 \
-The length of time in seconds that the Release phase will last.
+The length of time (in seconds) that the Release phase will last.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release_shape**\
 Default: `0.5`\
 \
-A value between 0.0 and 1.0 that determines the shape of the Release curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential.
+A value between 0.0 and 1.0 that determines the shape of the Release curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential. This value will be ignored if `linear` is set to `true`.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **sustain**\
 Default: `0.5`
