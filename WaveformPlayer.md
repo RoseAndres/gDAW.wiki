@@ -1,9 +1,9 @@
 **Inherits**: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node) < [Object](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object) < [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html)
 
-# **Description**
+## **Description**
 Plays an audio waveform non-positionally.
 
-# **Properties**
+## **Properties**
 | Type | Name | Default |
 |------|------|---------|
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | attack | `0.5` |
@@ -23,7 +23,7 @@ Plays an audio waveform non-positionally.
 | Waveform | waveform | `SINE` |
 
 
-# **Methods**
+## **Methods**
 | Type | Name(args) |
 |------|------------|
 | void | finish **()** |
