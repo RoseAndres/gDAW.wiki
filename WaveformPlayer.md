@@ -4,6 +4,8 @@
 Plays an audio waveform non-positionally.
 
 # **Properties**
+| Type | Name | Default |
+|------|------|---------|
 | Waveform | waveform | `SINE` |
 | Note | note | `C` |
 | int | octave | `4` |
