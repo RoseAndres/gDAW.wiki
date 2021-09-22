@@ -35,7 +35,7 @@ Plays an audio waveform non-positionally.
 
 ## **Signals**
 - **state_changed** **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) from, [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) to, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) time_in_state **)**\
-Emitted when this WaveformPlayer's ADSR state is changed.
+Emitted when this WaveformPlayer's ADSR state is changed.\
 \
 `from` the String key of the State this WaveformPlayer transitioned from.
 `to` the String key of the State this WaveformPlayer transitioned to.
