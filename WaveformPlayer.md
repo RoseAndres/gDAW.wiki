@@ -13,14 +13,14 @@ Plays an audio waveform non-positionally.
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | hz | `220` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | limit | `0.6` |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | linear | `false` |
-| Note | note | `C` |
+| [Note](#note) | note | `C` |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | octave | `4` |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | play | `false` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | release | `0.5` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | release_shape | `0.5` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | sustain | `0.5` |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | use_hz | `false` |
-| Waveform | waveform | `SINE` |
+| [Waveform](#waveform) | waveform | `SINE` |
 
 
 ## **Methods**
@@ -42,21 +42,83 @@ Emitted when this WaveformPlayer's ADSR state is changed.\
 `time_in_state` the amount of time in ms this WaveformPlayer was in the *from* state.\
 
 ## **Enumerations**
-enum **Note:**
+enum **Note:** <a name="note" />
 - **C, D, E, F, G, A, B** = **0, 2, 4, 5, 7, 9, 11** --- The musical note this WaveformPlayer will play. 
 - **CS, EB, FS, GS, BB** = **1, 3, 6, 8, 10** --- `-S` and `-B` indicate sharp and flat, respectively. Thus, `CS` and `BB` are equivalent to C<sup>*#*</sup> and B<sup>*b*</sup>.\
 \
 Note: The values of this enum are hard-coded; it does not account for equivalent notes (A<sup>*#*</sup> and B<sup>*b*</sup> or C<sup>*b*</sup> and B, for example).\
 ---
-enum **State:**
+enum **State:** <a name="state" />
 - **STOPPED** = **0** --- Sound is not being generated.
 - **ATTACK** = **1** --- The waveform is currently in the Attack phase.
 - **DECAY** = **2** --- The waveform is currently in the Decay phase.
 - **SUSTAIN** = **3** --- The waveform is currently in the Sustain phase.
 - **RELEASE** = **3** --- The waveform is currently in the Release phase.
 ---
-enum **Waveform:**
+enum **Waveform:** <a name="waveform" />
 - **SINE** = **0** --- A Sine wave will be used to generate sound. 
 - **TRIANGLE** = **1** --- A Triangle wave will be used to generate sound. 
 - **SQUARE** = **2** --- A Square wave will be used to generate sound. 
 - **SAW** = **3** --- A Saw wave will be used to generate sound. 
+\
+## **Property Descriptions**
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack** \
+| Default |
+|---------|
+| `0.5` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack_shape**\
+| Default |
+|---------|
+| `0.5` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay**\
+| Default |
+|---------|
+| `0.5` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay_shape**\
+| Default |
+|---------|
+| `0.5` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **hz**\
+| Default |
+|---------|
+| `220` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **limit**\
+| Default |
+|---------|
+| `0.6` |
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **linear**\
+| Default |
+|---------|
+| `false` |
+- [Note](#note) **note**\
+| Default |
+|---------|
+| `C` |
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **octave**\
+| Default |
+|---------|
+| `4` |
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **play**\
+| Default |
+|---------|
+| `false` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release**\
+| Default |
+|---------|
+| `0.5` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release_shape**\
+| Default |
+|---------|
+| `0.5` |
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **sustain**\
+| Default |
+|---------|
+| `0.5` |
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **use_hz**\
+| Default |
+|---------|
+| `false` |
+- [Waveform](#waveform) **waveform**\
+| Default |
+|---------|
+| `SINE` |
