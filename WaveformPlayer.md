@@ -48,8 +48,15 @@ enum **Note:**
 \
 Note: The values of this enum are hard-coded; it does not account for equivalent notes (A<sup>*#*</sup> and B<sup>*b*</sup> or C<sup>*b*</sup> and B, for example).\
 ---
+enum **State:**
+- **STOPPED** = **0** --- Sound is not being generated.
+- **ATTACK** = **1** --- The waveform is currently in the Attack phase.
+- **DECAY** = **2** --- The waveform is currently in the Decay phase.
+- **SUSTAIN** = **3** --- The waveform is currently in the Sustain phase.
+- **RELEASE** = **3** --- The waveform is currently in the Release phase.
+---
 enum **Waveform:**
-- **SINE** = **0** --- This WaveformPlayer will use a Sine wave to generate sound. 
-- **TRIANGLE** = **1** --- This WaveformPlayer will use a Triangle wave to generate sound.
-- **SQUARE** = **2** --- This WaveformPlayer will use a Square wave to generate sound.
-- **SAW** = **3** --- This WaveformPlayer will use a Saw wave to generate sound.
+- **SINE** = **0** --- A Sine wave will be used to generate sound. 
+- **TRIANGLE** = **1** --- A Triangle wave will be used to generate sound. 
+- **SQUARE** = **2** --- A Square wave will be used to generate sound. 
+- **SAW** = **3** --- A Saw wave will be used to generate sound. 
