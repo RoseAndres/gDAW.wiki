@@ -46,7 +46,7 @@ enum **Note:** <a name="note" />
 - **C, D, E, F, G, A, B** = **0, 2, 4, 5, 7, 9, 11** --- The musical note this WaveformPlayer will play. 
 - **CS, EB, FS, GS, BB** = **1, 3, 6, 8, 10** --- `-S` and `-B` indicate sharp and flat, respectively. Thus, `CS` and `BB` are equivalent to C<sup>*#*</sup> and B<sup>*b*</sup>.\
 \
-Note: The values of this enum are hard-coded; it does not account for equivalent notes (A<sup>*#*</sup> and B<sup>*b*</sup> or C<sup>*b*</sup> and B, for example).\
+Note: The values of this enum are hard-coded; it does not account for equivalent notes (A<sup>*#*</sup> and B<sup>*b*</sup> or C<sup>*b*</sup> and B, for example).
 ---
 enum **State:** <a name="state" />
 - **STOPPED** = **0** --- Sound is not being generated.
