@@ -93,7 +93,10 @@ Default: `0.6`\
 A value between 0.0 and 1.0 that determines percentage of the max GoDAW max volume that this WaveformPlayer will use as its own local max volume. 
 ---
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **linear**\
-Default: `false`
+Default: `false`\
+\
+If true, the ADSR curves will be linear. Otherwise, the curves will be quadratic and use the `attack_shape`, `decay_shape`, and `release_shape` properties to calculate the curves.
+---
 - [Note](#note) **note**\
 Default: `C`\
 \
@@ -128,6 +131,7 @@ A value between 0.0 and 1.0 that determines percentage of this WaveformPlayer's 
 Default: `false`\
 \
 If true, this WaveformPlayer will use the `hz` value directly as the frequency, otherwise the WaveformPlayer will calculate it using the `note` and `octave` values.
+---
 - [Waveform](#waveform) **waveform**\
 Default: `SINE`\
 \
