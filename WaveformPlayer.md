@@ -88,15 +88,27 @@ Default: `220`\
 A raw Hz value. This will be used as the sound's frequency instead of finding it with `note` and `octave`, if `use_hz` is set to `true`.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **limit**\
-Default: `0.6`
+Default: `0.6`\
+\
+A value between 0.0 and 1.0 that determines percentage of the max GoDAW max volume that this WaveformPlayer will use as its own local max volume. 
+---
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **linear**\
 Default: `false`
 - [Note](#note) **note**\
-Default: `C`
+Default: `C`\
+\
+The note is to be played. Ignored if `use_hz` is `true`.
+---
 - [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **octave**\
-Default: `4`
+Default: `4`\
+\
+The octave the current note is to be played in. Ignored if `use_hz` is `true`.
+---
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **play**\
-Default: `false`
+Default: `false`\
+\
+If true, the WaveformPlayer will emit noise according to the envelope and frequency determined by its other vars. This will also cause the WaveformPlayer to emit sound when toggled in-editor.
+---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release**\
 Default: `0.5`\
 \
@@ -108,8 +120,16 @@ Default: `0.5`\
 A value between 0.0 and 1.0 that determines the shape of the Release curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential. This value will be ignored if `linear` is set to `true`.
 ---
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **sustain**\
-Default: `0.5`
+Default: `0.5`\
+\
+A value between 0.0 and 1.0 that determines percentage of this WaveformPlayer's local max volume (`limit`) that will be used as the volume during the sustain phase of the ADSR envelope.
+---
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **use_hz**\
-Default: `false`
+Default: `false`\
+\
+If true, this WaveformPlayer will use the `hz` value directly as the frequency, otherwise the WaveformPlayer will calculate it using the `note` and `octave` values.
 - [Waveform](#waveform) **waveform**\
-Default: `SINE`
+Default: `SINE`\
+\
+The waveform this WaveformPlayer will use to generate audio.
+---
