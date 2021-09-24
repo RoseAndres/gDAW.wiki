@@ -136,4 +136,13 @@ If true, this WaveformPlayer will use the `hz` value directly as the frequency, 
 Default: `SINE`\
 \
 The waveform this WaveformPlayer will use to generate audio.
+
+## Method Descriptions
+- void **start ( )**\
+\
+Starts sound emission from the WaveformPlayer.
+---
+- void **finish ( )**\
+\
+Initiates the stopping of sound emission from the WaveformPlayer (starts the release).
 ---
