@@ -29,7 +29,7 @@ Plays an audio waveform non-positionally.
 ## **Methods**
 | Type | Name(args) |
 |------|------------|
-| void | finish **()** |
+| void | [finish](#finish) **()** |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [frequency](#frequency) **()** |
 | [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) | [get_state](#get_state) **()** |
 | void | [set_state](#set_state) **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) new_state **)** |
