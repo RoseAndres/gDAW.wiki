@@ -146,3 +146,7 @@ Starts sound emission from the WaveformPlayer.
 \
 Initiates the stopping of sound emission from the WaveformPlayer (starts the release).
 ---
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **is_playing ( )**\
+\
+Returns `false` if the WaveformPlayer's state is equal to `State.STOPPED`. Returns `true` otherwise.
+---
