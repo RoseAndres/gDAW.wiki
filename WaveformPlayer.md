@@ -6,24 +6,24 @@ Plays an audio waveform non-positionally.
 ## **Properties**
 | Type | Name | Default |
 |------|------|---------|
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | attack | `0.5` |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | attack_shape | `0.5` |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | decay | `0.5` |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | decay_shape | `0.5` |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | hz | `220` |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | last_level | |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | limit | `0.6` |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | linear | `false` |
-| [Note](#note) | note | `C` |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | octave | `4` |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | play | `false` |
-| [AudioStreamPlayback](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayback.html) | playback | |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | release | `0.5` |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | release_shape | `0.5` |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | sustain | `0.5` |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | use_hz | `false` |
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | was_playing | |
-| [Waveform](#waveform) | waveform | `SINE` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [attack](#attack) | `0.5` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [attack_shape](#attack_shape) | `0.5` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [decay](#decay) | `0.5` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [decay_shape](#decay_shape) | `0.5` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [hz](#hz) | `220` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [last_level](#last_level) | |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [limit](#limit) | `0.6` |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [linear](#linear) | `false` |
+| [Note](#note) | [note](#note) | `C` |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [octave](#octave) | `4` |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [play](#play) | `false` |
+| [AudioStreamPlayback](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayback.html) | [playback](#playback) | |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [release](#release) | `0.5` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [release_shape](#release_shape) | `0.5` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [sustain](#sustain) | `0.5` |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [use_hz](#use_hz) | `false` |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [was_playing](#was_playing) | |
+| [Waveform](#waveform) | [waveform](#waveform) | `SINE` |
 
 
 ## **Methods**
@@ -37,7 +37,7 @@ Plays an audio waveform non-positionally.
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | time_in_state **()** |
 
 ## **Signals**
-- **state_changed** **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) from, [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) to, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) time_in_state **)** <a name="state_changed" />\
+- <a name="state_changed" /> **state_changed** **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) from, [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) to, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) time_in_state **)**\
 Emitted when this WaveformPlayer's ADSR state is changed.\
 \
 `from` the key of the State this WaveformPlayer transitioned from.\
@@ -45,7 +45,7 @@ Emitted when this WaveformPlayer's ADSR state is changed.\
 `time_in_state` the amount of time in ms this WaveformPlayer was in the *from* state.\
 
 ## **Enumerations**
-enum **Note:** <a name="note" />
+enum **Note:** <a name="note_enum" />
 - **C, D, E, F, G, A, B** = **0, 2, 4, 5, 7, 9, 11** --- The musical note this WaveformPlayer will play. 
 - **CS, EB, FS, GS, BB** = **1, 3, 6, 8, 10** --- `-S` and `-B` indicate sharp and flat, respectively. Thus, `CS` and `BB` are equivalent to C<sup>*#*</sup> and B<sup>*b*</sup>.\
 \
@@ -58,84 +58,84 @@ enum **State:** <a name="state" />
 - **SUSTAIN** = **3** --- The waveform is currently in the Sustain phase.
 - **RELEASE** = **3** --- The waveform is currently in the Release phase.
 ---
-enum **Waveform:** <a name="waveform" />
+enum **Waveform:** <a name="waveform_enum" />
 - **SINE** = **0** --- A Sine wave will be used to generate sound. 
 - **TRIANGLE** = **1** --- A Triangle wave will be used to generate sound. 
 - **SQUARE** = **2** --- A Square wave will be used to generate sound. 
 - **SAW** = **3** --- A Saw wave will be used to generate sound. 
 \
 ## **Property Descriptions**
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack**\
+- <a name="attack"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack**\
 Default: `0.5`\
 \
 The length of time (in seconds) that the Attack phase will last.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack_shape**\
+- <a name="attack_shape"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack_shape**\
 Default: `0.5`\
 \
 A value between 0.0 and 1.0 that determines the shape of the Attack curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential. This value will be ignored if `linear` is set to `true`.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay**\
+- <a name="decay"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay**\
 Default: `0.5`\
 \
 The length of time (in seconds) that the Decay phase will last.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay_shape**\
+- <a name="decay_shape"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **decay_shape**\
 Default: `0.5`\
 \
 A value between 0.0 and 1.0 that determines the shape of the Decay curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential. This value will be ignored if `linear` is set to `true`.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **hz**\
+- <a name="hz"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **hz**\
 Default: `220`\
 \
 A raw Hz value. This will be used as the sound's frequency instead of finding it with `note` and `octave`, if `use_hz` is set to `true`.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **limit**\
+- <a name="limit"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **limit**\
 Default: `0.6`\
 \
 A value between 0.0 and 1.0 that determines percentage of the max GoDAW max volume that this WaveformPlayer will use as its own local max volume. 
 ---
-- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **linear**\
+- <a name="linear"/>[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **linear**\
 Default: `false`\
 \
 If true, the ADSR curves will be linear. Otherwise, the curves will be quadratic and use the `attack_shape`, `decay_shape`, and `release_shape` properties to calculate the curves.
 ---
-- [Note](#note) **note**\
+- <a name="note"/>[Note](#note_enum) **note**\
 Default: `C`\
 \
 The note is to be played. Ignored if `use_hz` is `true`.
 ---
-- [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **octave**\
+- <a name="octave"/>[int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **octave**\
 Default: `4`\
 \
 The octave the current note is to be played in. Ignored if `use_hz` is `true`.
 ---
-- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **play**\
+- <a name="play"/>[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **play**\
 Default: `false`\
 \
 If true, the WaveformPlayer will emit noise according to the envelope and frequency determined by its other vars. This will also cause the WaveformPlayer to emit sound when toggled in-editor.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release**\
+- <a name="release"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release**\
 Default: `0.5`\
 \
 The length of time (in seconds) that the Release phase will last.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release_shape**\
+- <a name="release_shape"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **release_shape**\
 Default: `0.5`\
 \
 A value between 0.0 and 1.0 that determines the shape of the Release curve. Higher values will result in a more logarithmic curve, while lower values will appear more exponential. This value will be ignored if `linear` is set to `true`.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **sustain**\
+- <a name="sustain"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **sustain**\
 Default: `0.5`\
 \
 A value between 0.0 and 1.0 that determines percentage of this WaveformPlayer's local max volume (`limit`) that will be used as the volume during the sustain phase of the ADSR envelope.
 ---
-- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **use_hz**\
+- <a name="use_hz"/>[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **use_hz**\
 Default: `false`\
 \
 If true, this WaveformPlayer will use the `hz` value directly as the frequency, otherwise the WaveformPlayer will calculate it using the `note` and `octave` values.
 ---
-- [Waveform](#waveform) **waveform**\
+- <a name="waveform"/>[Waveform](#waveform_enum) **waveform**\
 Default: `SINE`\
 \
 The waveform this WaveformPlayer will use to generate audio.
