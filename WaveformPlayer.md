@@ -11,15 +11,18 @@ Plays an audio waveform non-positionally.
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | decay | `0.5` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | decay_shape | `0.5` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | hz | `220` |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | last_level | |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | limit | `0.6` |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | linear | `false` |
 | [Note](#note) | note | `C` |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | octave | `4` |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | play | `false` |
+| [AudioStreamPlayback](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayback.html) | playback | |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | release | `0.5` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | release_shape | `0.5` |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | sustain | `0.5` |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | use_hz | `false` |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | was_playing | |
 | [Waveform](#waveform) | waveform | `SINE` |
 
 
