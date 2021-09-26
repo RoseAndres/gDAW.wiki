@@ -30,11 +30,11 @@ Plays an audio waveform non-positionally.
 | Type | Name(args) |
 |------|------------|
 | void | finish **()** |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | frequency **()** |
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) | get_state **()** |
-| void | set_state **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) new_state **)** |
-| void | start **()** |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | time_in_state **()** |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [frequency](#frequency) **()** |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) | [get_state](#get_state) **()** |
+| void | [set_state](#set_state) **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) new_state **)** |
+| void | [start](#start) **()** |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [time_in_state](#time_in_state) **()** |
 
 ## **Signals**
 - <a name="state_changed" /> **state_changed** **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) from, [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) to, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) time_in_state **)**\
@@ -141,30 +141,30 @@ Default: `SINE`\
 The waveform this WaveformPlayer will use to generate audio.
 
 ## Method Descriptions
-- void **start ( )**\
+- <a name="start"/>void **start ( )**\
 \
 Starts sound emission from the WaveformPlayer.
 ---
-- void **finish ( )**\
+- <a name="finish"/>void **finish ( )**\
 \
 Initiates the stopping of sound emission from the WaveformPlayer (starts the release).
 ---
-- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **is_playing ( )**\
+- <a name="is_playing"/>[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) **is_playing ( )**\
 \
 Returns `false` if the WaveformPlayer's state is equal to `State.STOPPED`. Returns `true` otherwise.
 ---
-- void **set_state (** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) `state_key` **)**\
+- <a name="set_state"/>void **set_state (** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) `state_key` **)**\
 \
 Sets the WaveformPlayer's state to the State value corresponding to the given `state_key`. Emits a [`state_changed`](#state_changed) signal.
 ---
-- [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) **get_state ( )**\
+- <a name="get_state"/>[String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) **get_state ( )**\
 \
 Returns the [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) representation of the WaveformPlayer's current state.
 ---
-- [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **time_in_state ( )**\
+- <a name="time_in_state"/>[int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **time_in_state ( )**\
 \
 Returns the amount of time (in milliseconds) that the WaveformPlayer has been in its current state.
 ---
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **frequency ( )**\
+- <a name="frequency"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **frequency ( )**\
 \
 Returns the raw frequency being used by the WaveformPlayer to generate audio.
