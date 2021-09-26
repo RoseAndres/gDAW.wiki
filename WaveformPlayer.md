@@ -34,7 +34,7 @@ Plays an audio waveform non-positionally.
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | time_in_state **()** |
 
 ## **Signals**
-- **state_changed** **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) from, [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) to, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) time_in_state **)**\
+- **state_changed** **(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) from, [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) to, [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) time_in_state **)** <a name="state_changed" />\
 Emitted when this WaveformPlayer's ADSR state is changed.\
 \
 `from` the key of the State this WaveformPlayer transitioned from.\
@@ -150,3 +150,18 @@ Initiates the stopping of sound emission from the WaveformPlayer (starts the rel
 \
 Returns `false` if the WaveformPlayer's state is equal to `State.STOPPED`. Returns `true` otherwise.
 ---
+- void **set_state (** [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) `state_key` **)**\
+\
+Sets the WaveformPlayer's state to the State value corresponding to the given `state_key`. Emits a [`state_changed`](#state_changed) signal.
+---
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) **get_state ( )**\
+\
+Returns the [String](https://docs.godotengine.org/en/stable/classes/class_string.html#class-string) representation of the WaveformPlayer's current state.
+---
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) **time_in_state ( )**\
+\
+Returns the amount of time (in milliseconds) that the WaveformPlayer has been in its current state.
+---
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **frequency ( )**\
+\
+Returns the raw frequency being used by the WaveformPlayer to generate audio.
