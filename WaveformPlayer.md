@@ -64,7 +64,7 @@ enum **Waveform:** <a name="waveform_enum" />
 - **SQUARE** = **2** --- A Square wave will be used to generate sound. 
 - **SAW** = **3** --- A Saw wave will be used to generate sound.
 - **WHITE_NOISE** = **4** --- The generated noise will be White Noise (sounds like heavy rain).
-- **BROWN_NOISE** = **5** --- The generated noise will be Brownian Noise (deeper than White Noise, akin to a thunderstorm).\
+- **BROWN_NOISE** = **5** --- The generated noise will be Brownian Noise (deeper than White Noise, akin to a thunderstorm).
 ## **Property Descriptions**
 - <a name="attack"/>[float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) **attack**\
 Default: `0.5`\
